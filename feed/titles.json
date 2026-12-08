@@ -1,14 +1,14 @@
 {
   "count": 244,
   "minRating": 60,
-  "updatedAt": "2026-12-07T16:35:06.254Z",
+  "updatedAt": "2026-12-08T00:09:05.076Z",
   "meta": {
-    "lastScanAt": "2026-12-07T16:35:06.254Z",
+    "lastScanAt": "2026-12-08T00:09:05.076Z",
     "lastScanStats": {
       "candidates": 342,
-      "matched": 81,
-      "qualified": 81,
-      "skipped": 261,
+      "matched": 80,
+      "qualified": 80,
+      "skipped": 262,
       "errors": 0,
       "newSeries": 0,
       "newMovies": 0,
@@ -33,7 +33,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-22T11:01:22.884Z",
-      "lastSeenAt": "2026-12-07T16:35:00.289Z",
+      "lastSeenAt": "2026-12-08T00:09:03.467Z",
       "qualified": true,
       "seasonCount": 9,
       "latestSeason": 9,
@@ -77,7 +77,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-08-30T10:14:25.282Z",
-      "lastSeenAt": "2026-12-07T16:35:01.026Z",
+      "lastSeenAt": "2026-12-08T00:09:04.112Z",
       "qualified": true,
       "seasonCount": 6,
       "latestSeason": 6,
@@ -99,7 +99,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-09-16T09:38:21.866Z",
-      "lastSeenAt": "2026-12-07T16:35:00.372Z",
+      "lastSeenAt": "2026-12-08T00:09:03.538Z",
       "qualified": true,
       "seasonCount": 4,
       "latestSeason": 4,
@@ -948,7 +948,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-22T11:01:33.584Z",
-      "lastSeenAt": "2026-12-07T16:35:00.940Z",
+      "lastSeenAt": "2026-12-08T00:09:04.035Z",
       "qualified": true,
       "seasonCount": 38,
       "latestSeason": 38,
@@ -970,7 +970,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-08-05T12:23:17.687Z",
-      "lastSeenAt": "2026-12-07T16:35:00.570Z",
+      "lastSeenAt": "2026-12-08T00:09:03.709Z",
       "qualified": true,
       "seasonCount": 14,
       "latestSeason": 14,
@@ -992,7 +992,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-09-16T09:38:54.648Z",
-      "lastSeenAt": "2026-12-07T16:35:06.119Z",
+      "lastSeenAt": "2026-12-08T00:09:04.957Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -1788,7 +1788,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-08-26T05:28:54.642Z",
-      "lastSeenAt": "2026-12-07T16:35:04.165Z",
+      "lastSeenAt": "2026-12-08T00:09:04.641Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2165,7 +2165,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-07-30T12:04:28.989Z",
-      "lastSeenAt": "2026-12-07T16:35:00.478Z",
+      "lastSeenAt": "2026-12-08T00:09:03.629Z",
       "qualified": true,
       "seasonCount": 2,
       "latestSeason": 2,
@@ -2209,7 +2209,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-08-26T05:28:37.535Z",
-      "lastSeenAt": "2026-12-07T16:35:01.047Z",
+      "lastSeenAt": "2026-12-08T00:09:04.130Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2364,7 +2364,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-24T05:34:20.861Z",
-      "lastSeenAt": "2026-12-07T16:35:06.010Z",
+      "lastSeenAt": "2026-12-08T00:09:04.860Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2430,7 +2430,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-24T05:34:07.533Z",
-      "lastSeenAt": "2026-12-07T16:35:01.532Z",
+      "lastSeenAt": "2026-12-08T00:09:04.551Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2606,7 +2606,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-23T06:01:20.064Z",
-      "lastSeenAt": "2026-12-07T16:35:06.230Z",
+      "lastSeenAt": "2026-12-08T00:09:05.050Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2804,7 +2804,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-22T05:59:49.615Z",
-      "lastSeenAt": "2026-12-07T16:35:04.195Z",
+      "lastSeenAt": "2026-12-08T00:09:04.668Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2914,7 +2914,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-21T06:05:10.066Z",
-      "lastSeenAt": "2026-12-07T16:35:04.232Z",
+      "lastSeenAt": "2026-12-08T00:09:04.697Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3310,7 +3310,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:48.908Z",
-      "lastSeenAt": "2026-12-07T16:35:06.073Z",
+      "lastSeenAt": "2026-12-08T00:09:04.917Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3354,7 +3354,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:31.365Z",
-      "lastSeenAt": "2026-12-07T16:35:06.206Z",
+      "lastSeenAt": "2026-12-08T00:09:05.033Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3376,7 +3376,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:16.205Z",
-      "lastSeenAt": "2026-12-07T16:35:06.131Z",
+      "lastSeenAt": "2026-12-08T00:09:04.970Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3398,7 +3398,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:09.770Z",
-      "lastSeenAt": "2026-12-07T16:35:06.101Z",
+      "lastSeenAt": "2026-12-08T00:09:04.944Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3911,7 +3911,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-07-26T10:55:58.455Z",
-      "lastSeenAt": "2026-12-07T16:35:05.998Z",
+      "lastSeenAt": "2026-12-08T00:09:04.850Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5105,7 +5105,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-07-24T12:04:26.971Z",
-      "lastSeenAt": "2026-12-07T16:35:01.545Z",
+      "lastSeenAt": "2026-12-08T00:09:04.561Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5127,7 +5127,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-07-24T12:04:22.904Z",
-      "lastSeenAt": "2026-12-07T16:35:06.241Z",
+      "lastSeenAt": "2026-12-08T00:09:05.065Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5149,7 +5149,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-07-24T12:04:09.198Z",
-      "lastSeenAt": "2026-12-07T16:35:06.182Z",
+      "lastSeenAt": "2026-12-08T00:09:05.015Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5193,7 +5193,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-24T12:02:47.819Z",
-      "lastSeenAt": "2026-12-07T16:35:01.425Z",
+      "lastSeenAt": "2026-12-08T00:09:04.461Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5215,7 +5215,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-24T12:02:22.077Z",
-      "lastSeenAt": "2026-12-07T16:35:01.376Z",
+      "lastSeenAt": "2026-12-08T00:09:04.401Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5259,7 +5259,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-24T12:01:25.647Z",
-      "lastSeenAt": "2026-12-07T16:35:01.185Z",
+      "lastSeenAt": "2026-12-08T00:09:04.251Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5303,7 +5303,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-07-24T12:00:31.811Z",
-      "lastSeenAt": "2026-11-30T23:48:49.693Z",
+      "lastSeenAt": "2026-12-08T00:09:03.979Z",
       "qualified": true,
       "seasonCount": 1,
       "latestSeason": 1,
@@ -5347,7 +5347,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-07-24T12:00:15.720Z",
-      "lastSeenAt": "2026-12-07T16:35:00.784Z",
+      "lastSeenAt": "2026-12-08T00:09:03.939Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5369,7 +5369,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-07-24T12:00:00.048Z",
-      "lastSeenAt": "2026-12-07T16:35:00.850Z",
+      "lastSeenAt": "2026-12-08T00:09:03.873Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5413,7 +5413,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-07-22T11:01:54.205Z",
-      "lastSeenAt": "2026-12-07T16:35:06.155Z",
+      "lastSeenAt": "2026-12-08T00:09:04.985Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
