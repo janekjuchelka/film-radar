@@ -1,23 +1,46 @@
 {
   "count": 244,
   "minRating": 60,
-  "updatedAt": "2026-12-13T02:28:30.641Z",
+  "updatedAt": "2026-12-13T19:41:03.742Z",
   "meta": {
-    "lastScanAt": "2026-12-13T02:28:30.641Z",
+    "lastScanAt": "2026-12-13T19:41:03.742Z",
     "lastScanStats": {
-      "candidates": 334,
-      "matched": 71,
-      "qualified": 71,
-      "skipped": 263,
+      "candidates": 337,
+      "matched": 77,
+      "qualified": 77,
+      "skipped": 260,
       "errors": 0,
       "newSeries": 0,
       "newMovies": 0,
       "newSeasons": 0,
-      "newOnProvider": 0,
+      "newOnProvider": 1,
       "trackedOnly": 0
     }
   },
   "titles": [
+    {
+      "id": "tm296917",
+      "justwatchId": "tm296917",
+      "title": "První člověk",
+      "year": 2018,
+      "type": "movie",
+      "csfdId": 502300,
+      "csfdRating": 76,
+      "csfdUrl": "https://www.csfd.cz/film/502300/prehled/",
+      "posterUrl": "https://images.justwatch.com/poster/156051022/s718/prvni-clovek.jpg",
+      "providers": [
+        "oneplay",
+        "netflix"
+      ],
+      "firstSeenAt": "2026-08-19T11:55:51.569Z",
+      "lastSeenAt": "2026-12-13T19:40:56.001Z",
+      "qualified": true,
+      "seasonCount": null,
+      "latestSeason": null,
+      "eventType": "new_movie",
+      "eventAt": "2026-12-13T19:40:56.001Z",
+      "feedEligible": true
+    },
     {
       "id": "ts81342",
       "justwatchId": "ts81342",
@@ -33,7 +56,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-22T11:01:22.884Z",
-      "lastSeenAt": "2026-12-13T02:28:29.167Z",
+      "lastSeenAt": "2026-12-13T19:40:59.368Z",
       "qualified": true,
       "seasonCount": 9,
       "latestSeason": 9,
@@ -77,7 +100,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-08-30T10:14:25.282Z",
-      "lastSeenAt": "2026-12-13T02:28:29.489Z",
+      "lastSeenAt": "2026-12-13T19:40:59.606Z",
       "qualified": true,
       "seasonCount": 6,
       "latestSeason": 6,
@@ -99,7 +122,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-09-16T09:38:21.866Z",
-      "lastSeenAt": "2026-12-13T02:28:29.063Z",
+      "lastSeenAt": "2026-12-13T19:40:56.015Z",
       "qualified": true,
       "seasonCount": 4,
       "latestSeason": 4,
@@ -749,7 +772,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-09-19T09:08:30.193Z",
-      "lastSeenAt": "2026-12-13T02:28:30.137Z",
+      "lastSeenAt": "2026-12-13T19:41:00.095Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -948,7 +971,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-22T11:01:33.584Z",
-      "lastSeenAt": "2026-12-13T02:28:29.571Z",
+      "lastSeenAt": "2026-12-13T19:40:59.619Z",
       "qualified": true,
       "seasonCount": 38,
       "latestSeason": 38,
@@ -970,7 +993,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-08-05T12:23:17.687Z",
-      "lastSeenAt": "2026-12-08T00:09:03.709Z",
+      "lastSeenAt": "2026-12-13T19:40:55.991Z",
       "qualified": true,
       "seasonCount": 14,
       "latestSeason": 14,
@@ -992,7 +1015,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-09-16T09:38:54.648Z",
-      "lastSeenAt": "2026-12-13T02:28:30.506Z",
+      "lastSeenAt": "2026-12-13T19:41:03.649Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2077,7 +2100,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-29T11:27:51.837Z",
-      "lastSeenAt": "2026-12-13T02:28:30.178Z",
+      "lastSeenAt": "2026-12-13T19:41:01.820Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2165,7 +2188,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-07-30T12:04:28.989Z",
-      "lastSeenAt": "2026-12-13T02:28:29.043Z",
+      "lastSeenAt": "2026-12-13T19:40:55.979Z",
       "qualified": true,
       "seasonCount": 2,
       "latestSeason": 2,
@@ -2209,7 +2232,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-08-26T05:28:37.535Z",
-      "lastSeenAt": "2026-12-13T02:28:29.623Z",
+      "lastSeenAt": "2026-12-13T19:40:59.676Z",
       "qualified": true,
       "seasonCount": 2,
       "latestSeason": 2,
@@ -2430,7 +2453,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-24T05:34:07.533Z",
-      "lastSeenAt": "2026-12-13T02:28:30.311Z",
+      "lastSeenAt": "2026-12-13T19:41:03.511Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2518,7 +2541,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-08-24T05:33:46.950Z",
-      "lastSeenAt": "2026-11-18T19:11:28.434Z",
+      "lastSeenAt": "2026-12-13T19:40:59.800Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2606,7 +2629,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-23T06:01:20.064Z",
-      "lastSeenAt": "2026-12-13T02:28:30.622Z",
+      "lastSeenAt": "2026-12-13T19:41:03.731Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2738,7 +2761,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-22T11:42:19.271Z",
-      "lastSeenAt": "2026-12-13T02:28:30.250Z",
+      "lastSeenAt": "2026-12-13T19:41:01.806Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3310,7 +3333,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:48.908Z",
-      "lastSeenAt": "2026-12-13T02:28:30.461Z",
+      "lastSeenAt": "2026-12-13T19:41:03.614Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3354,7 +3377,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:31.365Z",
-      "lastSeenAt": "2026-12-13T02:28:30.602Z",
+      "lastSeenAt": "2026-12-13T19:41:03.715Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3376,7 +3399,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:16.205Z",
-      "lastSeenAt": "2026-12-13T02:28:30.532Z",
+      "lastSeenAt": "2026-12-13T19:41:03.665Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3398,7 +3421,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:09.770Z",
-      "lastSeenAt": "2026-12-13T02:28:30.484Z",
+      "lastSeenAt": "2026-12-13T19:41:03.635Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3672,28 +3695,6 @@
       "feedEligible": true
     },
     {
-      "id": "tm296917",
-      "justwatchId": "tm296917",
-      "title": "První člověk",
-      "year": 2018,
-      "type": "movie",
-      "csfdId": 502300,
-      "csfdRating": 76,
-      "csfdUrl": "https://www.csfd.cz/film/502300/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/156051022/s718/prvni-clovek.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-08-19T11:55:51.569Z",
-      "lastSeenAt": "2026-08-20T11:58:40.762Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_movie",
-      "eventAt": "2026-08-19T11:55:51.569Z",
-      "feedEligible": true
-    },
-    {
       "id": "tm143861",
       "justwatchId": "tm143861",
       "title": "Hanebný pancharti",
@@ -3795,7 +3796,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:55:17.870Z",
-      "lastSeenAt": "2026-12-13T02:28:30.230Z",
+      "lastSeenAt": "2026-12-13T19:41:01.829Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3911,7 +3912,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-07-26T10:55:58.455Z",
-      "lastSeenAt": "2026-12-13T02:28:30.376Z",
+      "lastSeenAt": "2026-12-13T19:41:03.580Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5149,7 +5150,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-07-24T12:04:09.198Z",
-      "lastSeenAt": "2026-12-13T02:28:30.586Z",
+      "lastSeenAt": "2026-12-13T19:41:03.696Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5193,7 +5194,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-24T12:02:47.819Z",
-      "lastSeenAt": "2026-12-13T02:28:30.023Z",
+      "lastSeenAt": "2026-12-13T19:41:00.015Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5215,7 +5216,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-24T12:02:22.077Z",
-      "lastSeenAt": "2026-12-13T02:28:29.946Z",
+      "lastSeenAt": "2026-12-13T19:40:59.955Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5259,7 +5260,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-24T12:01:25.647Z",
-      "lastSeenAt": "2026-12-13T02:28:29.746Z",
+      "lastSeenAt": "2026-12-13T19:40:59.749Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5325,7 +5326,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-07-24T12:00:25.696Z",
-      "lastSeenAt": "2026-12-04T05:41:51.671Z",
+      "lastSeenAt": "2026-12-13T19:40:59.597Z",
       "qualified": true,
       "seasonCount": 1,
       "latestSeason": 1,
@@ -5347,7 +5348,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-07-24T12:00:15.720Z",
-      "lastSeenAt": "2026-12-13T02:28:29.394Z",
+      "lastSeenAt": "2026-12-13T19:40:59.509Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5369,7 +5370,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-07-24T12:00:00.048Z",
-      "lastSeenAt": "2026-12-13T02:28:29.347Z",
+      "lastSeenAt": "2026-12-13T19:40:59.480Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5413,7 +5414,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-07-22T11:01:54.205Z",
-      "lastSeenAt": "2026-12-13T02:28:30.545Z",
+      "lastSeenAt": "2026-12-13T19:41:03.676Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
