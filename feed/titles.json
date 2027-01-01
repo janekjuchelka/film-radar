@@ -1,23 +1,92 @@
 {
-  "count": 244,
+  "count": 225,
   "minRating": 60,
-  "updatedAt": "2026-12-31T18:19:24.414Z",
+  "updatedAt": "2027-01-01T13:21:58.862Z",
   "meta": {
-    "lastScanAt": "2026-12-31T18:19:24.414Z",
+    "lastScanAt": "2027-01-01T13:21:58.862Z",
     "lastScanStats": {
-      "candidates": 360,
-      "matched": 83,
-      "qualified": 83,
-      "skipped": 277,
+      "candidates": 347,
+      "matched": 74,
+      "qualified": 74,
+      "skipped": 273,
       "errors": 0,
       "newSeries": 0,
       "newMovies": 0,
       "newSeasons": 0,
-      "newOnProvider": 0,
+      "newOnProvider": 3,
       "trackedOnly": 0
     }
   },
   "titles": [
+    {
+      "id": "tm1248245",
+      "justwatchId": "tm1248245",
+      "title": "Ježek Sonic 3",
+      "year": 2024,
+      "type": "movie",
+      "csfdId": 1319792,
+      "csfdRating": 71,
+      "csfdUrl": "https://www.csfd.cz/film/1319792/prehled/",
+      "posterUrl": "https://images.justwatch.com/poster/320046994/s718/sonic-the-hedgehog-3.jpg",
+      "providers": [
+        "netflix",
+        "oneplay"
+      ],
+      "firstSeenAt": "2026-08-13T14:42:28.527Z",
+      "lastSeenAt": "2027-01-01T13:21:55.115Z",
+      "qualified": true,
+      "seasonCount": null,
+      "latestSeason": null,
+      "eventType": "new_movie",
+      "eventAt": "2027-01-01T13:21:55.115Z",
+      "feedEligible": true
+    },
+    {
+      "id": "tm316242",
+      "justwatchId": "tm316242",
+      "title": "Top Gun: Maverick",
+      "year": 2022,
+      "type": "movie",
+      "csfdId": 286035,
+      "csfdRating": 86,
+      "csfdUrl": "https://www.csfd.cz/film/286035/prehled/",
+      "posterUrl": "https://images.justwatch.com/poster/331624779/s718/top-gun-maverick.jpg",
+      "providers": [
+        "oneplay",
+        "disney"
+      ],
+      "firstSeenAt": "2026-08-19T11:55:35.733Z",
+      "lastSeenAt": "2027-01-01T13:21:53.080Z",
+      "qualified": true,
+      "seasonCount": null,
+      "latestSeason": null,
+      "eventType": "new_movie",
+      "eventAt": "2027-01-01T13:21:53.080Z",
+      "feedEligible": true
+    },
+    {
+      "id": "tm214019",
+      "justwatchId": "tm214019",
+      "title": "13 hodin: Tajní vojáci z Benghází",
+      "year": 2016,
+      "type": "movie",
+      "csfdId": 51848,
+      "csfdRating": 77,
+      "csfdUrl": "https://www.csfd.cz/film/51848/prehled/",
+      "posterUrl": "https://images.justwatch.com/poster/180326752/s718/13-hodin-tajni-vojaci-z-benghazi.jpg",
+      "providers": [
+        "oneplay",
+        "disney"
+      ],
+      "firstSeenAt": "2026-10-23T09:43:31.287Z",
+      "lastSeenAt": "2027-01-01T13:21:52.994Z",
+      "qualified": true,
+      "seasonCount": null,
+      "latestSeason": null,
+      "eventType": "new_movie",
+      "eventAt": "2027-01-01T13:21:52.994Z",
+      "feedEligible": true
+    },
     {
       "id": "tm60488",
       "justwatchId": "tm60488",
@@ -79,7 +148,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-22T11:01:22.884Z",
-      "lastSeenAt": "2026-12-31T18:19:19.648Z",
+      "lastSeenAt": "2027-01-01T13:21:41.664Z",
       "qualified": true,
       "seasonCount": 9,
       "latestSeason": 9,
@@ -101,7 +170,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-08-28T17:06:58.157Z",
-      "lastSeenAt": "2026-12-31T18:19:19.738Z",
+      "lastSeenAt": "2027-01-01T13:21:44.114Z",
       "qualified": true,
       "seasonCount": 2,
       "latestSeason": 2,
@@ -123,7 +192,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-08-30T10:14:25.282Z",
-      "lastSeenAt": "2026-12-31T18:19:20.362Z",
+      "lastSeenAt": "2027-01-01T13:21:52.790Z",
       "qualified": true,
       "seasonCount": 6,
       "latestSeason": 6,
@@ -145,7 +214,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-09-16T09:38:21.866Z",
-      "lastSeenAt": "2026-12-31T18:19:19.826Z",
+      "lastSeenAt": "2027-01-01T13:21:45.858Z",
       "qualified": true,
       "seasonCount": 4,
       "latestSeason": 4,
@@ -264,28 +333,6 @@
       "latestSeason": null,
       "eventType": "new_movie",
       "eventAt": "2026-10-23T09:43:35.782Z",
-      "feedEligible": true
-    },
-    {
-      "id": "tm214019",
-      "justwatchId": "tm214019",
-      "title": "13 hodin: Tajní vojáci z Benghází",
-      "year": 2016,
-      "type": "movie",
-      "csfdId": 51848,
-      "csfdRating": 77,
-      "csfdUrl": "https://www.csfd.cz/film/51848/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/180326752/s718/13-hodin-tajni-vojaci-z-benghazi.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-10-23T09:43:31.287Z",
-      "lastSeenAt": "2026-12-19T15:38:50.907Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_movie",
-      "eventAt": "2026-10-23T09:43:31.287Z",
       "feedEligible": true
     },
     {
@@ -672,28 +719,6 @@
       "feedEligible": true
     },
     {
-      "id": "ts392220",
-      "justwatchId": "ts392220",
-      "title": "Oddělení Q",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1487455,
-      "csfdRating": 81,
-      "csfdUrl": "https://www.csfd.cz/film/1487455/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/333986971/s718/department-q.jpg",
-      "providers": [
-        "netflix"
-      ],
-      "firstSeenAt": "2026-09-20T09:34:09.156Z",
-      "lastSeenAt": "2026-12-31T18:19:19.681Z",
-      "qualified": true,
-      "seasonCount": 2,
-      "latestSeason": 2,
-      "eventType": "new_series",
-      "eventAt": "2026-09-20T09:34:09.156Z",
-      "feedEligible": true
-    },
-    {
       "id": "tm170315",
       "justwatchId": "tm170315",
       "title": "Nekonečný příběh",
@@ -773,7 +798,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-09-19T09:08:36.281Z",
-      "lastSeenAt": "2026-11-22T18:08:31.947Z",
+      "lastSeenAt": "2027-01-01T13:21:56.853Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -795,7 +820,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-09-19T09:08:30.193Z",
-      "lastSeenAt": "2026-12-31T18:19:21.454Z",
+      "lastSeenAt": "2027-01-01T13:21:58.622Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -950,7 +975,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-08-14T08:50:13.240Z",
-      "lastSeenAt": "2026-12-31T18:19:19.706Z",
+      "lastSeenAt": "2027-01-01T13:21:45.875Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -994,10 +1019,10 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-22T11:01:33.584Z",
-      "lastSeenAt": "2026-12-31T18:19:20.450Z",
+      "lastSeenAt": "2027-01-01T13:21:52.963Z",
       "qualified": true,
-      "seasonCount": 38,
-      "latestSeason": 38,
+      "seasonCount": null,
+      "latestSeason": null,
       "eventType": "new_season",
       "eventAt": "2026-09-16T15:13:07.174Z",
       "feedEligible": true
@@ -1016,7 +1041,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-08-05T12:23:17.687Z",
-      "lastSeenAt": "2026-12-31T18:19:20.138Z",
+      "lastSeenAt": "2027-01-01T13:21:47.707Z",
       "qualified": true,
       "seasonCount": 14,
       "latestSeason": 14,
@@ -1038,7 +1063,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-09-16T09:38:54.648Z",
-      "lastSeenAt": "2026-12-31T18:19:24.288Z",
+      "lastSeenAt": "2027-01-01T13:21:58.753Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -1066,28 +1091,6 @@
       "latestSeason": null,
       "eventType": "new_movie",
       "eventAt": "2026-09-16T09:38:26.270Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts1893",
-      "justwatchId": "ts1893",
-      "title": "Maličké království Bena a Holly",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 255844,
-      "csfdRating": 70,
-      "csfdUrl": "https://www.csfd.cz/film/255844/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/174586501/s718/ben-and-hollys-little-kingdom.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-09-15T09:45:27.355Z",
-      "lastSeenAt": "2026-10-12T20:03:02.978Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-09-15T09:45:27.355Z",
       "feedEligible": true
     },
     {
@@ -1445,28 +1448,6 @@
       "feedEligible": true
     },
     {
-      "id": "ts399133",
-      "justwatchId": "ts399133",
-      "title": "Toxické město",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1561015,
-      "csfdRating": 76,
-      "csfdUrl": "https://www.csfd.cz/film/1561015/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/326289694/s718/toxic-town.jpg",
-      "providers": [
-        "netflix"
-      ],
-      "firstSeenAt": "2026-09-09T09:21:16.008Z",
-      "lastSeenAt": "2026-09-09T14:53:13.510Z",
-      "qualified": true,
-      "seasonCount": 1,
-      "latestSeason": 1,
-      "eventType": "new_series",
-      "eventAt": "2026-09-09T09:21:16.008Z",
-      "feedEligible": true
-    },
-    {
       "id": "tm91084",
       "justwatchId": "tm91084",
       "title": "Ať žijí duchové!",
@@ -1552,28 +1533,6 @@
       "latestSeason": null,
       "eventType": "new_movie",
       "eventAt": "2026-09-08T09:19:01.208Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts371470",
-      "justwatchId": "ts371470",
-      "title": "Černý králík",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1581539,
-      "csfdRating": 72,
-      "csfdUrl": "https://www.csfd.cz/film/1581539/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/334231442/s718/black-rabbit.jpg",
-      "providers": [
-        "netflix"
-      ],
-      "firstSeenAt": "2026-09-08T09:18:41.253Z",
-      "lastSeenAt": "2026-09-08T14:49:47.570Z",
-      "qualified": true,
-      "seasonCount": 1,
-      "latestSeason": 1,
-      "eventType": "new_series",
-      "eventAt": "2026-09-08T09:18:41.253Z",
       "feedEligible": true
     },
     {
@@ -1878,7 +1837,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-09-03T09:23:24.695Z",
-      "lastSeenAt": "2026-12-31T18:19:21.126Z",
+      "lastSeenAt": "2027-01-01T13:21:58.532Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2220,28 +2179,6 @@
       "feedEligible": true
     },
     {
-      "id": "ts424764",
-      "justwatchId": "ts424764",
-      "title": "Chad Powers",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1559233,
-      "csfdRating": 79,
-      "csfdUrl": "https://www.csfd.cz/film/1559233/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/354456393/s718/chad-powers.jpg",
-      "providers": [
-        "disney"
-      ],
-      "firstSeenAt": "2026-08-26T05:28:37.535Z",
-      "lastSeenAt": "2026-12-17T17:00:30.610Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-08-26T05:28:37.535Z",
-      "feedEligible": true
-    },
-    {
       "id": "tm16819",
       "justwatchId": "tm16819",
       "title": "Apollo 13",
@@ -2454,7 +2391,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-24T05:34:07.533Z",
-      "lastSeenAt": "2026-12-31T18:19:21.160Z",
+      "lastSeenAt": "2027-01-01T13:21:55.065Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -2938,7 +2875,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-21T06:05:10.066Z",
-      "lastSeenAt": "2026-12-31T18:19:21.238Z",
+      "lastSeenAt": "2027-01-01T13:21:56.816Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3277,28 +3214,6 @@
       "feedEligible": true
     },
     {
-      "id": "ts463482",
-      "justwatchId": "ts463482",
-      "title": "Patience",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1624480,
-      "csfdRating": 73,
-      "csfdUrl": "https://www.csfd.cz/film/1624480/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/324968890/s718/patience.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-08-19T11:58:04.816Z",
-      "lastSeenAt": "2026-12-18T16:32:14.767Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-08-19T11:58:04.816Z",
-      "feedEligible": true
-    },
-    {
       "id": "tm1924791",
       "justwatchId": "tm1924791",
       "title": "LEGO F1: Z Kladna až do Miami",
@@ -3334,7 +3249,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:48.908Z",
-      "lastSeenAt": "2026-12-31T18:19:21.568Z",
+      "lastSeenAt": "2027-01-01T13:21:58.699Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3378,7 +3293,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:31.365Z",
-      "lastSeenAt": "2026-12-31T18:19:24.389Z",
+      "lastSeenAt": "2027-01-01T13:21:58.847Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3400,7 +3315,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:16.205Z",
-      "lastSeenAt": "2026-12-31T18:19:24.313Z",
+      "lastSeenAt": "2027-01-01T13:21:58.769Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3422,7 +3337,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:57:09.770Z",
-      "lastSeenAt": "2026-12-31T18:19:24.270Z",
+      "lastSeenAt": "2027-01-01T13:21:58.728Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3576,7 +3491,7 @@
         "oneplay"
       ],
       "firstSeenAt": "2026-08-19T11:56:16.347Z",
-      "lastSeenAt": "2026-12-31T18:19:21.202Z",
+      "lastSeenAt": "2027-01-01T13:21:56.788Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -3737,28 +3652,6 @@
       "latestSeason": null,
       "eventType": "new_movie",
       "eventAt": "2026-08-19T11:55:40.007Z",
-      "feedEligible": true
-    },
-    {
-      "id": "tm316242",
-      "justwatchId": "tm316242",
-      "title": "Top Gun: Maverick",
-      "year": 2022,
-      "type": "movie",
-      "csfdId": 286035,
-      "csfdRating": 86,
-      "csfdUrl": "https://www.csfd.cz/film/286035/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/331624779/s718/top-gun-maverick.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-08-19T11:55:35.733Z",
-      "lastSeenAt": "2026-12-27T17:10:53.930Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_movie",
-      "eventAt": "2026-08-19T11:55:35.733Z",
       "feedEligible": true
     },
     {
@@ -4032,28 +3925,6 @@
       "latestSeason": null,
       "eventType": "new_movie",
       "eventAt": "2026-08-17T06:06:18.443Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts317436",
-      "justwatchId": "ts317436",
-      "title": "Váš dobrý soused Spider-Man",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1140501,
-      "csfdRating": 79,
-      "csfdUrl": "https://www.csfd.cz/film/1140501/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/323465327/s718/spider-man-freshman-year.jpg",
-      "providers": [
-        "disney"
-      ],
-      "firstSeenAt": "2026-08-16T06:00:00.979Z",
-      "lastSeenAt": "2026-08-18T11:55:23.686Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-08-16T06:00:00.979Z",
       "feedEligible": true
     },
     {
@@ -4342,28 +4213,6 @@
       "latestSeason": null,
       "eventType": "new_movie",
       "eventAt": "2026-08-13T14:42:33.311Z",
-      "feedEligible": true
-    },
-    {
-      "id": "tm1248245",
-      "justwatchId": "tm1248245",
-      "title": "Ježek Sonic 3",
-      "year": 2024,
-      "type": "movie",
-      "csfdId": 1319792,
-      "csfdRating": 71,
-      "csfdUrl": "https://www.csfd.cz/film/1319792/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/320046994/s718/sonic-the-hedgehog-3.jpg",
-      "providers": [
-        "netflix"
-      ],
-      "firstSeenAt": "2026-08-13T14:42:28.527Z",
-      "lastSeenAt": "2026-08-14T14:34:04.727Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_movie",
-      "eventAt": "2026-08-13T14:42:28.527Z",
       "feedEligible": true
     },
     {
@@ -4852,28 +4701,6 @@
       "feedEligible": true
     },
     {
-      "id": "ts542830",
-      "justwatchId": "ts542830",
-      "title": "Lockerbie",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1483314,
-      "csfdRating": 77,
-      "csfdUrl": "https://www.csfd.cz/film/1483314/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/333693627/s718/lockerbie-2025.jpg",
-      "providers": [
-        "netflix"
-      ],
-      "firstSeenAt": "2026-08-02T14:50:47.192Z",
-      "lastSeenAt": "2026-09-06T13:51:29.612Z",
-      "qualified": true,
-      "seasonCount": 1,
-      "latestSeason": 1,
-      "eventType": "new_series",
-      "eventAt": "2026-08-02T14:50:47.192Z",
-      "feedEligible": true
-    },
-    {
       "id": "tm1553857",
       "justwatchId": "tm1553857",
       "title": "Predátor: Nebezpečné území",
@@ -4915,50 +4742,6 @@
       "latestSeason": null,
       "eventType": "new_movie",
       "eventAt": "2026-07-31T17:02:02.018Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts454649",
-      "justwatchId": "ts454649",
-      "title": "Dynastie Murdaughových: Smrt v rodině",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1730439,
-      "csfdRating": 72,
-      "csfdUrl": "https://www.csfd.cz/film/1730439/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/337756592/s718/murdaugh-death-in-the-family.jpg",
-      "providers": [
-        "disney"
-      ],
-      "firstSeenAt": "2026-07-31T12:28:05.801Z",
-      "lastSeenAt": "2026-07-31T12:28:05.801Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-07-31T12:28:05.801Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts361124",
-      "justwatchId": "ts361124",
-      "title": "Správná americká rodina",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1611322,
-      "csfdRating": 77,
-      "csfdUrl": "https://www.csfd.cz/film/1611322/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/329546425/s718/good-american-family.jpg",
-      "providers": [
-        "disney"
-      ],
-      "firstSeenAt": "2026-07-30T12:06:41.073Z",
-      "lastSeenAt": "2026-10-29T17:10:27.719Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-07-30T12:06:41.073Z",
       "feedEligible": true
     },
     {
@@ -5072,116 +4855,6 @@
       "feedEligible": true
     },
     {
-      "id": "ts484009",
-      "justwatchId": "ts484009",
-      "title": "Slovan Bratislava: Cesta za snom",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1692860,
-      "csfdRating": 73,
-      "csfdUrl": "https://www.csfd.cz/film/1692860/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/332184863/s718/slovan-bratislava-cesta-za-snom.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-07-24T12:04:31.050Z",
-      "lastSeenAt": "2026-10-14T15:37:17.865Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-07-24T12:04:31.050Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts452622",
-      "justwatchId": "ts452622",
-      "title": "Štěstíčku naproti",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1533384,
-      "csfdRating": 76,
-      "csfdUrl": "https://www.csfd.cz/film/1533384/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/338317737/s718/stesticku-naproti.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-07-24T12:04:26.971Z",
-      "lastSeenAt": "2026-12-08T22:08:59.655Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-07-24T12:04:26.971Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts509180",
-      "justwatchId": "ts509180",
-      "title": "Slovan Liberec: Zpátky na vrchol",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1520239,
-      "csfdRating": 80,
-      "csfdUrl": "https://www.csfd.cz/film/1520239/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/339160843/s718/slovan-liberec-zpatky-na-vrchol.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-07-24T12:04:22.904Z",
-      "lastSeenAt": "2026-12-08T00:09:05.065Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-07-24T12:04:22.904Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts424312",
-      "justwatchId": "ts424312",
-      "title": "Studna",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1477992,
-      "csfdRating": 76,
-      "csfdUrl": "https://www.csfd.cz/film/1477992/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/321500265/s718/studna.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-07-24T12:04:09.198Z",
-      "lastSeenAt": "2026-12-31T18:19:24.372Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-07-24T12:04:09.198Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts451589",
-      "justwatchId": "ts451589",
-      "title": "Sandokan: Malajský tygr",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1509265,
-      "csfdRating": 71,
-      "csfdUrl": "https://www.csfd.cz/film/1509265/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/338976518/s718/sandokan-2025.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-07-24T12:03:29.639Z",
-      "lastSeenAt": "2026-11-23T22:18:44.561Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-07-24T12:03:29.639Z",
-      "feedEligible": true
-    },
-    {
       "id": "ts526545",
       "justwatchId": "ts526545",
       "title": "Alice a Steve",
@@ -5195,7 +4868,7 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-24T12:02:47.819Z",
-      "lastSeenAt": "2026-12-31T18:19:21.054Z",
+      "lastSeenAt": "2027-01-01T13:21:54.996Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5217,56 +4890,12 @@
         "disney"
       ],
       "firstSeenAt": "2026-07-24T12:02:22.077Z",
-      "lastSeenAt": "2026-12-31T18:19:20.948Z",
+      "lastSeenAt": "2027-01-01T13:21:53.272Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
       "eventType": "new_series",
       "eventAt": "2026-07-24T12:02:22.077Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts353556",
-      "justwatchId": "ts353556",
-      "title": "Daredevil: Znovuzrození",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1214949,
-      "csfdRating": 76,
-      "csfdUrl": "https://www.csfd.cz/film/1214949/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/326901581/s718/daredevil-born-again.jpg",
-      "providers": [
-        "disney"
-      ],
-      "firstSeenAt": "2026-07-24T12:01:47.708Z",
-      "lastSeenAt": "2026-12-31T18:19:20.543Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-07-24T12:01:47.708Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts421489",
-      "justwatchId": "ts421489",
-      "title": "Ráj",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1595238,
-      "csfdRating": 79,
-      "csfdUrl": "https://www.csfd.cz/film/1595238/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/325942625/s718/paradise-2025.jpg",
-      "providers": [
-        "disney"
-      ],
-      "firstSeenAt": "2026-07-24T12:01:25.647Z",
-      "lastSeenAt": "2026-12-31T18:19:20.604Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-07-24T12:01:25.647Z",
       "feedEligible": true
     },
     {
@@ -5349,7 +4978,7 @@
         "netflix"
       ],
       "firstSeenAt": "2026-07-24T12:00:15.720Z",
-      "lastSeenAt": "2026-12-31T18:19:20.241Z",
+      "lastSeenAt": "2027-01-01T13:21:52.680Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
@@ -5371,56 +5000,12 @@
         "netflix"
       ],
       "firstSeenAt": "2026-07-24T12:00:00.048Z",
-      "lastSeenAt": "2026-12-31T18:19:20.320Z",
+      "lastSeenAt": "2027-01-01T13:21:52.694Z",
       "qualified": true,
       "seasonCount": null,
       "latestSeason": null,
       "eventType": "new_movie",
       "eventAt": "2026-07-24T12:00:00.048Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts434394",
-      "justwatchId": "ts434394",
-      "title": "To monstrum ve mně",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1719477,
-      "csfdRating": 75,
-      "csfdUrl": "https://www.csfd.cz/film/1719477/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/339035334/s718/the-beast-in-me.jpg",
-      "providers": [
-        "netflix"
-      ],
-      "firstSeenAt": "2026-07-24T11:58:42.306Z",
-      "lastSeenAt": "2026-10-18T14:12:31.957Z",
-      "qualified": true,
-      "seasonCount": 1,
-      "latestSeason": 1,
-      "eventType": "new_series",
-      "eventAt": "2026-07-24T11:58:42.306Z",
-      "feedEligible": true
-    },
-    {
-      "id": "ts509168",
-      "justwatchId": "ts509168",
-      "title": "Berlusconi: Condemned to Win",
-      "year": 2025,
-      "type": "series",
-      "csfdId": 1735109,
-      "csfdRating": 75,
-      "csfdUrl": "https://www.csfd.cz/film/1735109/prehled/",
-      "posterUrl": "https://images.justwatch.com/poster/339558104/s718/.jpg",
-      "providers": [
-        "oneplay"
-      ],
-      "firstSeenAt": "2026-07-22T11:01:54.205Z",
-      "lastSeenAt": "2026-12-31T18:19:24.334Z",
-      "qualified": true,
-      "seasonCount": null,
-      "latestSeason": null,
-      "eventType": "new_series",
-      "eventAt": "2026-07-22T11:01:54.205Z",
       "feedEligible": true
     }
   ]
